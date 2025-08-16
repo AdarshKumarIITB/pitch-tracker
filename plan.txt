@@ -1,0 +1,9 @@
+Ideal setup:
+1. Input for youtube link of video
+2. Backend automatically download correct audio type from ssyoutube or equivalent and stores in a location
+3. Spleeter is then run to separate audio
+4. pesto is run in an accurate mode to form fundamental frequency for the actual vocals
+5. UI is shown - with vocals or vocals + instruments - user can play to see how vocals and frequency is printed in real time 
+6. UI only shows a certain range of frequencies and certain temporal period - -4 to +2 seconds only
+
+7. User can turn on mic and sing along and tracker shows how good they are against actuals (happens through pesto model's ONNX variables)  
